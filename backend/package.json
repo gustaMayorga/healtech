@@ -1,0 +1,28 @@
+{
+  "name": "meditriage-backend",
+  "version": "1.0.0",
+  "description": "Backend API para MediTriage AI - Plataforma de evaluación de síntomas",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "init-db": "node src/scripts/initDb.js",
+    "test": "echo \"Tests pendientes\" && exit 0"
+  },
+  "keywords": ["healthtech", "telemedicine", "ai", "triage"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "better-sqlite3": "^9.2.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
